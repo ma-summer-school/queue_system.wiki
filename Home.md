@@ -6,7 +6,9 @@ To e-Queue είναι ένα πρόγραμμα, το οποίο έχει ως �
 
 #### Οδηγίες Εγκατάστασης
 
-<todo>
+TODO
+
+#### Links
 
 [Απαιτήσεις προγράμματος](https://github.com/ma-summer-school/queue_system/wiki/%CE%91%CF%80%CE%B1%CE%B9%CF%84%CE%AE%CF%83%CE%B5%CE%B9%CF%82-%CE%A0%CF%81%CE%BF%CE%B3%CF%81%CE%AC%CE%BC%CE%BC%CE%B1%CF%84%CE%BF%CF%82)
 
