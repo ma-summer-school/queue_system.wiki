@@ -4,26 +4,27 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 
 * Σε υπολογιστή με λειτουργικό **Linux**
 
-** Dependencies
-*** Εγκατάσταση του opengl, γράφοντας στο terminal \:
-
-sudo apt-get install freeglut3 
-<br>
-και
-<br>
-sudo apt-get install freeglut3-dev
-
-*** Εγκατάσταση του GLEW, γράφοντας \:
-
-sudo apt-get install libglew-dev
-
-*** libjpeg
-
-sudo apt-get install libpng-dev
-
-*** zlib
-
-sudo apt-get install zlib1g-dev
-
-
-
+<ul>
+    <li>
+        Dependencies
+        <ul>
+            <li>
+                Εγκατάσταση του opengl, γράφοντας στο terminal \:
+                sudo apt-get install freeglut3 
+                sudo apt-get install freeglut3-dev
+            </li>
+            <li>
+                Εγκατάσταση του GLEW, γράφοντας \:
+                sudo apt-get install libglew-dev
+            </li>
+            <li>
+                Εγκατάσταση του libjpeg, γράφοντας \:
+                sudo apt-get install libpng-dev
+            </li>
+            <li>
+                Εγκατάσταση του zlib, γράφοντας \:
+                sudo apt-get install zlib1g-dev
+            </li>
+        </ul>
+    </li>
+</ul>
