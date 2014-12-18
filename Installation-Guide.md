@@ -7,7 +7,6 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
         Σε υπολογιστή με λειτουργικό <b>Linux</b>
         <br><i>Dependencies</i>
         <ul>
-            <br>
             <ol>
                 <li>
                     Εγκατάσταση του opengl, γράφοντας στο terminal :
