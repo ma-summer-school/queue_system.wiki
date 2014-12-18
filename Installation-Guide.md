@@ -22,9 +22,14 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
                         sudo apt-get install libglew-dev
                     </li>
                     <li>
-                        Εγκατάσταση του libjpeg, γράφοντας :
+                        Εγκατάσταση του libjpng, γράφοντας :
                         <br>
                         sudo apt-get install libpng-dev
+                    </li>
+                    <li>
+                        Εγκατάσταση του libjpeg, γράφοντας :
+                        <br>
+                        sudo apt-get install libjpeg-dev
                     </li>
                     <li>
                         Εγκατάσταση του zlib, γράφοντας :
