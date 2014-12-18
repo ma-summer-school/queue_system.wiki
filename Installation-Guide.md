@@ -9,7 +9,7 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
             <li>
                 Dependencies
                 <br>
-                <ol type="1">
+                <ol>
                     <li>
                         Εγκατάσταση του opengl, γράφοντας στο terminal :
                         <br>
