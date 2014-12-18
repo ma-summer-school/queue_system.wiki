@@ -8,9 +8,11 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
         <ul>
             <li>
                 Dependencies
+                <br>
                 <ul>
                     <li>
                         Εγκατάσταση του opengl, γράφοντας στο terminal :
+                        <br>
                         <br>
                         sudo apt-get install freeglut3 
                         sudo apt-get install freeglut3-dev
