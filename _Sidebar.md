@@ -5,3 +5,7 @@
 [Screenshots](https://github.com/ma-summer-school/queue_system/wiki/Screenshots)
 
 [About](https://github.com/ma-summer-school/queue_system/wiki/About)
+
+[]()
+
+[]()
