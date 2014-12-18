@@ -6,6 +6,6 @@
 
 [About](https://github.com/ma-summer-school/queue_system/wiki/About)
 
-[Απαιτήσεις Προγράμματος]()
+[Απαιτήσεις Προγράμματος](https://github.com/ma-summer-school/queue_system/wiki/Απαιτήσεις-Προγράμματος)
 
-[]()
+[Δοκιμές Testing](https://github.com/ma-summer-school/queue_system/wiki/Δοκιμές---Testing)
