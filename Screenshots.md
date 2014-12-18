@@ -2,8 +2,8 @@ TODO
 Screenshots \:
 
 * Από το μηχάνημα \:
-
-![Καινούγιο Χαρτάκι - Σειρά στον επόμενο](http://ufuntu.files.wordpress.com/2014/09/emu1.jpg?w=244&h=300)
+![lalala](http://ufuntu.files.wordpress.com/2014/09/admin.jpg?w=300&h=203)
+![](http://ufuntu.files.wordpress.com/2014/09/emu1.jpg?w=244&h=300)
 ![](http://ufuntu.files.wordpress.com/2014/09/emu2.jpg?w=234&h=300)
 ![](http://ufuntu.files.wordpress.com/2014/09/emu3.jpg?w=300&h=225)
 
