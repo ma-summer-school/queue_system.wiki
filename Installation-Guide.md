@@ -1,4 +1,4 @@
-TODO Checking, waiting for details about the installation from Stef & Sakis), (starting with the emulator), what else needs to be done?
+TODO Checking, waiting for details about the installation from Stef & Sakis), (starting with the emulator installation), what else needs to be done?
 
 Οδηγίες Εγκατάστασης του emulator
 
