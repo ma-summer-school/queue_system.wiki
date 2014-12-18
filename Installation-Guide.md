@@ -5,8 +5,8 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 <ul>
     <li>
         Σε υπολογιστή με λειτουργικό <b>Linux</b>
+        <i>Dependencies</i>
         <ul>
-            Dependencies
             <br>
             <ol>
                 <li>
