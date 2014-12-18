@@ -14,6 +14,6 @@ Screenshots του συστήματος \:
 * Από τη σελίδα \:
 
 ![Web page](http://ufuntu.files.wordpress.com/2014/09/web.jpg?w=300&h=199)
-![Mobile page](http://ufuntu.files.wordpress.com/2014/09/mobile.jpg?w=300&h=294)
-![About page](http://ufuntu.files.wordpress.com/2014/09/about.jpg?w=300&h=286)
 ![Admin page](http://ufuntu.files.wordpress.com/2014/09/admin.jpg?w=300&h=203)
+![About page](http://ufuntu.files.wordpress.com/2014/09/about.jpg?w=300&h=286)
+![Mobile page](http://ufuntu.files.wordpress.com/2014/09/mobile.jpg?w=300&h=294)
