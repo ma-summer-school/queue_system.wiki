@@ -4,12 +4,12 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 
 <ul>
     <li>
-        Σε υπολογιστή με λειτουργικό **Linux**
+        Σε υπολογιστή με λειτουργικό <b>Linux</b>
         <ul>
             <li>
                 Dependencies
                 <br>
-                <ul>
+                <ol>
                     <li>
                         Εγκατάσταση του opengl, γράφοντας στο terminal :
                         <br>
@@ -31,7 +31,7 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
                         <br>
                         sudo apt-get install zlib1g-dev
                     </li>
-                </ul>
+                </ol>
             </li>
         </ul>
     </li>
