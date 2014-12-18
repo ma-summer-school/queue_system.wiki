@@ -6,6 +6,6 @@
 
 [About](https://github.com/ma-summer-school/queue_system/wiki/About)
 
-[]()
+[Απαιτήσεις Προγράμματος]()
 
 []()
