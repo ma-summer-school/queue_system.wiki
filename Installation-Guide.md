@@ -60,9 +60,15 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 				<br>
 				<b>cd equemu/</b>
 			</li>
-			<li>και πληκτρολογείτε στο terminal <b>make</b> και <b>./RUN</b></li>
+			<li>και πληκτρολογείτε στο terminal 
+			<br><b>make</b>
+			<br><b>./RUN</b></li>
 		</ul>
-		
-		Μπορείτε εναλλακτικά για την εγκατάσταση του emulator, να κατεβάσετε το <i>αρχείο</i> και να το τρέξετε με δικαιώματα διαχειριστή, πληκτρολογώντας στο terminal <b>chmod +rxw install_emulator</b> και <b>./install_emulator.sh</b>
+		<br>
+		Μπορείτε εναλλακτικά για την εγκατάσταση του emulator, να κατεβάσετε το <i>αρχείο</i> και να το τρέξετε με δικαιώματα διαχειριστή, πληκτρολογώντας στο terminal 
+		<br>
+		<b>chmod +rxw install_emulator</b> 
+		<br>	
+		<b>./install_emulator.sh</b>
 	</li>
 </ul>
