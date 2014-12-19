@@ -15,55 +15,53 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 				<li><b>sudo apt-get install apache2</b></li>
 			</ul>
 		</li>
-		
+		<br>
 		<li>
 			Οδηγίες εγκατάστασης του emulator
-			<ol>
+			<br>
+			<br><i>Dependencies</i>
+			<ul>
 				<li>
-					<br><i>Dependencies</i>
-					<ul>
-						<li>
-							Εγκατάσταση του opengl, γράφοντας στο terminal :
-							<br>
-							<b>sudo apt-get install freeglut3 freeglut3-dev</b>
-						</li>
-						<li>
-							Εγκατάσταση του GLEW, γράφοντας :
-							<br>
-							<b>sudo apt-get install libglew-dev</b>
-						</li>
-						<li>
-							Εγκατάσταση του libjpng, γράφοντας :
-							<br>
-							<b>sudo apt-get install libpng12-dev</b>
-						</li>
-						<li>
-							Εγκατάσταση του libjpeg, γράφοντας :
-							<br>
-							<b>sudo apt-get install libjpeg-dev</b>
-						</li>
-						<li>
-							Εγκατάσταση του zlib, γράφοντας :
-							<br>
-							<b>sudo apt-get install zlib1g-dev</b>
-						</li>
-						<li>
-							Εγκατάσταση του socat, γράφοντας :
-							<br>
-							<b>sudo apt-get install socat</b>
-						</li>
-					</ul>
+					Εγκατάσταση του opengl, γράφοντας στο terminal :
+					<br>
+					<b>sudo apt-get install freeglut3 freeglut3-dev</b>
 				</li>
-			</ol>
+				<li>
+					Εγκατάσταση του GLEW, γράφοντας :
+					<br>
+					<b>sudo apt-get install libglew-dev</b>
+				</li>
+				<li>
+					Εγκατάσταση του libjpng, γράφοντας :
+					<br>
+					<b>sudo apt-get install libpng12-dev</b>
+				</li>
+				<li>
+					Εγκατάσταση του libjpeg, γράφοντας :
+					<br>
+					<b>sudo apt-get install libjpeg-dev</b>
+				</li>
+				<li>
+					Εγκατάσταση του zlib, γράφοντας :
+					<br>
+					<b>sudo apt-get install zlib1g-dev</b>
+				</li>
+				<li>
+					Εγκατάσταση του socat, γράφοντας :
+					<br>
+					<b>sudo apt-get install socat</b>
+				</li>
+				<br>
+			</ul>
+			<i>Symlink</i>
+			<ul>
+				<li></li>
+				<li></li>
+			</ul>
 		</li>
-		
+
+		<br>
 		<li>
-		Symlink
-			<ol>
-				<li></li>
-				<li></li>
-			</ol>
-		</li>
 		
 	</li>
     <li></li>
