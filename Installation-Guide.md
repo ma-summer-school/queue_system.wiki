@@ -14,7 +14,7 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 				<li><b>sudo apt-get update</b></li>
 				<li><b>sudo apt-get install apache2</b></li>
 			</ul>
-		</li>
+		
 		<br>
 		<li>
 			Οδηγίες εγκατάστασης του emulator
