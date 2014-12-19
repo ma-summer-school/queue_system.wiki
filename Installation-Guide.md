@@ -65,7 +65,7 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 			<br><b>./RUN</b></li>
 		</ul>
 		<br>
-		Μπορείτε εναλλακτικά για την εγκατάσταση του emulator, να κατεβάσετε το <i>αρχείο</i> και να το τρέξετε με δικαιώματα διαχειριστή, πληκτρολογώντας στο terminal 
+		Μπορείτε εναλλακτικά για την εγκατάσταση του emulator, να κατεβάσετε το <i><a href="https://github.com/ma-summer-school/queue_system/blob/master/install_emulator.sh">αρχείο</a></i> και να το τρέξετε με δικαιώματα διαχειριστή, πληκτρολογώντας στο terminal 
 		<br>
 		<ul>
 			<li><b>chmod +rxw install_emulator</b></li>
