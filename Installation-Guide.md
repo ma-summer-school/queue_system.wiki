@@ -1,4 +1,4 @@
-om Stef & Sakis), (starting with the emulator installation), what else needs to be done?
+TODO Checking, waiting for details about the installation from Stef & Sakis), (starting with the emulator installation), what else needs to be done?
 
 <ul>
 	
@@ -18,10 +18,10 @@ om Stef & Sakis), (starting with the emulator installation), what else needs to 
 		
 		<li>
 			Οδηγίες εγκατάστασης του emulator
-			<ul>
-				<br><i>Dependencies</i>
+			<ol>
 				<li>
-					<ol>
+					<br><i>Dependencies</i>
+					<ul>
 						<li>
 							Εγκατάσταση του opengl, γράφοντας στο terminal :
 							<br>
@@ -52,9 +52,9 @@ om Stef & Sakis), (starting with the emulator installation), what else needs to 
 							<br>
 							<b>sudo apt-get install socat</b>
 						</li>
-					</ol>
+					</ul>
 				</li>
-			</ul>
+			</ol>
 		</li>
 		
 		<li>
