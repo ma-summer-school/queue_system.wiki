@@ -67,8 +67,9 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 		<br>
 		Μπορείτε εναλλακτικά για την εγκατάσταση του emulator, να κατεβάσετε το <i>αρχείο</i> και να το τρέξετε με δικαιώματα διαχειριστή, πληκτρολογώντας στο terminal 
 		<br>
-		<b>chmod +rxw install_emulator</b> 
-		<br>	
-		<b>./install_emulator.sh</b>
+		<ul>
+			<li><b>chmod +rxw install_emulator</b></li>
+			<li><b>./install_emulator.sh</b></li>
+		</ul>
 	</li>
 </ul>
