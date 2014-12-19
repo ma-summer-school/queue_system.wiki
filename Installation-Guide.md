@@ -3,14 +3,16 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 <br>
 Οδηγίες εγκατάστασης σε υπολογιστή με λειτουργικό <b>Linux</b>
 <br>
-<br>
-
 <ul>
 	<li>
 		Οδηγίες εγκατάστασης του Apache Server
 		<ul>
 			<li><b>sudo apt-get update</b></li>
 			<li><b>sudo apt-get install apache2</b></li>
+		</ul>
+		Για την ενεργοποίηση της php
+		<ul>
+			<li><b>sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt</b></li>
 		</ul>
 	</li>
 	<br>
@@ -51,10 +53,16 @@ TODO Checking, waiting for details about the installation from Stef & Sakis), (s
 			</li>
 			<br>
 		</ul>
-		<i>Symlink</i>
+		<i>Για να τρέξετε τον emulator:</i>
 		<ul>
-			<li></li>
-			<li></li>
+			<li><b>git clone https://github.com/hikiko/equmu.git</b></li>
+			<li>Αλλάζετε τον τρέχοντα φάκελο εργασίας, γράφοντας
+				<br>
+				<b>cd equemu/</b>
+			</li>
+			<li>και πληκτρολογείτε στο terminal <b>make</b> και <b>./RUN</b></li>
 		</ul>
+		
+		Μπορείτε εναλλακτικά για την εγκατάσταση του emulator, να κατεβάσετε το <i>αρχείο</i> και να το τρέξετε με δικαιώματα διαχειριστή, πληκτρολογώντας στο terminal <b>chmod +rxw install_emulator</b> και <b>./install_emulator.sh</b>
 	</li>
 </ul>
