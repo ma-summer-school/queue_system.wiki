@@ -1,6 +1,3 @@
-TODO Checking
-
-<br>
 Screenshots του συστήματος \:
 
 * Από το μηχάνημα \:
